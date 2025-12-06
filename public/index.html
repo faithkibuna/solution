@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <title>ScamShield Kenya</title>
+  </head>
+  <body class="bg-gray-100 text-gray-800 font-sans">
+    <!-- HEADER -->
+    <header class="bg-green-600 text-white py-8 shadow-md">
+      <div class="max-w-6xl mx-auto text-center">
+        <h1 class="text-4xl font-bold mb-2">ScamShield Kenya</h1>
+        <p class="text-lg">Protecting Kenyans from scams & frauds</p>
+      </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="bg-white shadow-md sticky top-0 z-10">
+      <div class="max-w-6xl mx-auto px-4">
+        <ul class="flex justify-around py-4">
+          <li>
+            <a href="#mpesaVerify" class="hover:text-green-600 font-semibold"
+              >M-Pesa Verify</a
+            >
+          </li>
+          <li>
+            <a
+              href="#whatsappAnalyzer"
+              class="hover:text-green-600 font-semibold"
+              >WhatsApp Analyzer</a
+            >
+          </li>
+          <li>
+            <a href="#smsDetector" class="hover:text-green-600 font-semibold"
+              >SMS Detector</a
+            >
+          </li>
+          <li>
+            <a href="#numberChecker" class="hover:text-green-600 font-semibold"
+              >Number Checker</a
+            >
+          </li>
+          <li>
+            <a href="#linkChecker" class="hover:text-green-600 font-semibold"
+              >Link Checker</a
+            >
+          </li>
+          <li>
+            <a
+              href="#screenshotScanner"
+              class="hover:text-green-600 font-semibold"
+              >Screenshot Scan</a
+            >
+          </li>
+          <li>
+            <a href="#businessCheck" class="hover:text-green-600 font-semibold"
+              >Business Check</a
+            >
+          </li>
+          <li>
+            <a href="#panicButton" class="hover:text-green-600 font-semibold"
+              >Panic Button</a
+            >
+          </li>
+          <li>
+            <a
+              href="#localScamAlerts"
+              class="hover:text-green-600 font-semibold"
+              >Local Alerts</a
+            >
+          </li>
+          <li>
+            <a
+              href="#communityReports"
+              class="hover:text-green-600 font-semibold"
+              >Community Reports</a
+            >
+          </li>
+          <li>
+            <a href="#reportScam" class="hover:text-green-600 font-semibold"
+              >Report Scam</a
+            >
+          </li>
+          <li>
+            <a href="#tips" class="hover:text-green-600 font-semibold">Tips</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- MAIN FEATURES -->
+    <main class="max-w-6xl mx-auto px-4 py-8 space-y-12">
+      <!-- 1. M-PESA VERIFICATION TOOL -->
+      <section id="mpesaVerify" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-green-700">
+          M-Pesa Verification Tool
+        </h2>
+        <p class="mb-4">
+          Verify M-Pesa names, numbers, and payment legitimacy.
+        </p>
+        <div class="space-y-3">
+          <input
+            type="text"
+            placeholder="Enter phone number"
+            class="w-full p-3 border rounded"
+          />
+          <input
+            type="text"
+            placeholder="Enter M-Pesa code (optional)"
+            class="w-full p-3 border rounded"
+          />
+          <button
+            class="w-full bg-green-600 text-white p-3 rounded hover:bg-green-700"
+          >
+            Verify
+          </button>
+        </div>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 2. WhatsApp Message Analyzer -->
+      <section id="whatsappAnalyzer" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-blue-600">
+          WhatsApp Message Analyzer
+        </h2>
+        <textarea
+          placeholder="Paste WhatsApp message"
+          class="w-full p-3 border rounded mb-3"
+        ></textarea>
+        <button
+          class="w-full bg-blue-600 text-white p-3 rounded hover:bg-blue-700"
+        >
+          Analyze
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 3. Auto Scam SMS Detector -->
+      <section id="smsDetector" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-yellow-500">
+          Auto Scam SMS Detector
+        </h2>
+        <textarea
+          placeholder="Paste suspicious SMS"
+          class="w-full p-3 border rounded mb-3"
+        ></textarea>
+        <button
+          class="w-full bg-yellow-500 text-black p-3 rounded hover:bg-yellow-600"
+        >
+          Check SMS
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 4. Number Checker -->
+      <section id="numberChecker" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-purple-600">
+          Phone Number Checker
+        </h2>
+        <input
+          type="text"
+          placeholder="Enter phone number"
+          class="w-full p-3 border rounded mb-3"
+        />
+        <button
+          class="w-full bg-purple-600 text-white p-3 rounded hover:bg-purple-700"
+        >
+          Check
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 5. Link Checker -->
+      <section id="linkChecker" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-indigo-600">
+          Website / Link Checker
+        </h2>
+        <input
+          type="text"
+          placeholder="Paste suspicious link"
+          class="w-full p-3 border rounded mb-3"
+        />
+        <button
+          class="w-full bg-indigo-600 text-white p-3 rounded hover:bg-indigo-700"
+        >
+          Scan Link
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 6. Screenshot Scam Detection -->
+      <section id="screenshotScanner" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-pink-600">
+          Screenshot Scam Analyzer
+        </h2>
+        <input type="file" accept="image/*" class="w-full mb-3" />
+        <button
+          class="w-full bg-pink-600 text-white p-3 rounded hover:bg-pink-700"
+        >
+          Analyze Screenshot
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 7. Business Legitimacy Checker -->
+      <section id="businessCheck" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-teal-600">
+          Business Legitimacy Checker
+        </h2>
+        <input
+          type="text"
+          placeholder="Business name, handle, or website"
+          class="w-full p-3 border rounded mb-3"
+        />
+        <button
+          class="w-full bg-teal-600 text-white p-3 rounded hover:bg-teal-700"
+        >
+          Check Business
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 8. Panic Button -->
+      <section id="panicButton" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-red-600">Panic Button</h2>
+        <p class="mb-3">Use when you feel scammed or unsafe.</p>
+        <button
+          class="w-full bg-red-600 text-white p-3 rounded hover:bg-red-700"
+        >
+          Activate Emergency Mode
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 9. Local Kenyan Scam Alerts -->
+      <section id="localScamAlerts" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-green-800">
+          Local Scam Alerts
+        </h2>
+        <p class="mb-3">See scam warnings based on your region.</p>
+        <button
+          class="w-full bg-green-800 text-white p-3 rounded hover:bg-green-900"
+        >
+          Get Alerts
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 10. Community-Powered Reports -->
+      <section id="communityReports" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-gray-800">Community Reports</h2>
+        <p class="mb-3">See scams reported by other Kenyans.</p>
+        <button
+          class="w-full bg-gray-800 text-white p-3 rounded hover:bg-gray-900"
+        >
+          Load Reports
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 11. Report a Scam -->
+      <section id="reportScam" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-orange-600">Report a Scam</h2>
+        <input
+          type="text"
+          placeholder="Scammer phone, link, or email"
+          class="w-full p-3 border rounded mb-3"
+        />
+        <textarea
+          placeholder="Describe the scam in detail"
+          class="w-full p-3 border rounded mb-3"
+        ></textarea>
+        <button
+          class="w-full bg-orange-600 text-white p-3 rounded hover:bg-orange-700"
+        >
+          Submit Report
+        </button>
+        <div class="result mt-3"></div>
+      </section>
+
+      <!-- 12. Safety Tips -->
+      <section id="tips" class="bg-white rounded-lg shadow p-6">
+        <h2 class="text-2xl font-bold mb-3 text-gray-700">
+          Safety Tips for Kenyans
+        </h2>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>Always verify M-Pesa names before sending money.</li>
+          <li>Never share ur M-Pesa PIN.</li>
+          <li>use storng password to lock your things</li>
+          <li>Beware of “urgent” messages requesting money.</li>
+          <li>dont share ur accounts to other or ur phone</li>
+          <li>Don't trust unknown numbers claiming to be Safaricom.</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-white text-center py-6 mt-12">
+      <p>© 2025 ScamShield Kenya — Built to protect Kenyans</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
